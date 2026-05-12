@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Resume Maker | Makhdoom Abdul Aleem</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="editor-pane">
+            <div class="editor-header">
+                <h2>📝 Resume Editor</h2>
+                <button class="btn-pdf" id="downloadBtn">📄 Download PDF</button>
+            </div>
+            
+            <div class="form-section">
+                <h3>Contact Information</h3>
+                <input type="text" id="inp-name" placeholder="Full Name (e.g., Shahzaib Khalid)">
+                <input type="text" id="inp-title" placeholder="Job Title (e.g., Senior AIML Engineer)">
+                <div class="form-row">
+                    <input type="text" id="inp-location" placeholder="Location (e.g., Pakistan)">
+                    <input type="text" id="inp-phone" placeholder="Phone (e.g., 0331-3774210)">
+                </div>
+                <input type="email" id="inp-email" placeholder="Email">
+                <input type="text" id="inp-linkedin" placeholder="LinkedIn URL">
+                <input type="text" id="inp-github" placeholder="GitHub URL">
+            </div>
+
+            <div class="form-section">
+                <h3>Professional Summary</h3>
+                <button class="btn-generate" id="generateBtn">⚡ Generate Summary</button>
+                <textarea id="inp-summary" rows="5" placeholder="Brief overview of your skills and goals..."></textarea>
+            </div>
+
+            <div class="form-section">
+                <h3>Experience</h3>
+                <input type="text" id="inp-exp-title" placeholder="Job Title">
+                <input type="text" id="inp-exp-company" placeholder="Company Name">
+                <input type="text" id="inp-exp-date" placeholder="Dates (e.g., 2021 - Present)">
+                <textarea id="inp-exp-desc" rows="4" placeholder="Key achievements and responsibilities..."></textarea>
+            </div>
+
+            <div class="form-section">
+                <h3>Skills</h3>
+                <textarea id="inp-skills" rows="3" placeholder="Comma separated (e.g., Python, React, Node.js, SQL)"></textarea>
+            </div>
+        </aside>
+
+        <main class="preview-pane">
+            <div class="paper" id="resumePaper">
+                <header class="resume-header">
+                    <h1 id="prev-name">Your Name</h1>
+                    <h2 id="prev-title">Your Title</h2>
+                    <div class="contact-info">
+                        <span id="prev-location">📍 Location</span>
+                        <span id="prev-phone">📞 Phone</span>
+                        <span id="prev-email">📧 Email</span>
+                        <a href="#" id="prev-linkedin" target="_blank">🔗 LinkedIn</a>
+                        <a href="#" id="prev-github" target="_blank">💻 GitHub</a>
+                    </div>
+                </header>
+
+                <div class="resume-body">
+                    <section class="resume-section">
+                        <h3>Summary</h3>
+                        <p id="prev-summary">Your professional summary will appear here. Click Generate Summary in the editor if you are stuck!</p>
+                    </section>
+
+                    <section class="resume-section">
+                        <h3>Experience</h3>
+                        <div class="exp-item">
+                            <div class="exp-header">
+                                <strong id="prev-exp-title">Job Title</strong>
+                                <span id="prev-exp-date" class="exp-date">Dates</span>
+                            </div>
+                            <div class="exp-company" id="prev-exp-company">Company Name</div>
+                            <ul id="prev-exp-desc">
+                                <li>Experience details will appear here...</li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <section class="resume-section">
+                        <h3>Skills</h3>
+                        <div class="skills-container" id="prev-skills">
+                            <span class="skill-badge">Skill 1</span>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>Built by <strong>Makhdoom Abdul Aleem</strong></p>
+        <div class="footer-creds">
+            <a href="https://www.upwork.com/freelancers/~015e6c72507369c4a1" target="_blank">Upwork Profile</a>
+            <a href="mailto:makhdoomabdulaleem@gmail.com">Email</a>
+            <a href="tel:+923473606783">+92 347 360 6783</a>
+        </div>
+        <div class="tools-nav">
+            More Tools 
+            <a href="https://makhdoom-131.github.io/seo-analyzer">SEO Analyzer</a>  
+            <a href="https://makhdoom-131.github.io/wp-security-audit">WP Security Scanner</a>  
+            <a href="https://makhdoom-131.github.io/shopify-theme-spy">Shopify Spy</a> 
+            <a href="https://makhdoom-131.github.io/aeo-schema-generator">AI Schema Generator</a> 
+            <a href="https://makhdoom-131.github.io/github-resume-maker">Resume Maker</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
